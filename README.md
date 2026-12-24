@@ -1,7 +1,7 @@
-# Times New Roman for Linux
+# Times New Roman for Linux — Download and Installation Guide
 
-Installation guide for the original Microsoft Times New Roman
-font family on Linux.
+Download and install original Times New Roman TTF fonts on
+Debian, Ubuntu, Arch Linux, Fedora and openSUSE.
 
 ## Font Styles
 
