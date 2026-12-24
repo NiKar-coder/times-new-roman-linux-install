@@ -1,2 +1,10 @@
-<h1>For Debian:</h1>
-<h2>sudo apt install ttf-mscorefonts-installer</h2>
+## Installation on Debian
+
+Install Microsoft TrueType Core Fonts, including Times New Roman:
+
+```bash
+sudo apt install ttf-mscorefonts-installer
+```
+
+> [!NOTE]
+> The `contrib` repository must be enabled.
