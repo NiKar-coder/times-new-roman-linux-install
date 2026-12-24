@@ -1,2 +1,2 @@
-<p>For Debian:</p>
-sudo apt install ttf-mscorefonts-installer
+<h1>For Debian:</h1>
+<h2>sudo apt install ttf-mscorefonts-installer</h2>
